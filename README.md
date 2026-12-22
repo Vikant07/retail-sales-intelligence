@@ -31,7 +31,7 @@ An exploratory retail analytics project using the Global Superstore business sce
 ## How to reproduce
 1. Obtain the Global Superstore dataset from a source whose licence permits your intended use.
 2. Record the original dataset URL, version, licence, row count, and schema in the data documentation.
-3. Place the authorised CSV in the data directory and update the notebook input path.
+3. Place the authorised CSV at data/raw_Global_Superstore.csv. The notebook checks this local path first and retains the previous Kaggle path as a fallback.
 4. Import the same dataset into your SQL database and verify the table and column names before running the SQL script.
 5. Rebuild or restore the Power BI report in Power BI Desktop, validate the model and DAX measures, and upload a working PBIX file.
 
